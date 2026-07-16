@@ -1,0 +1,7 @@
+package com.logistics.trackingsystem.exception;
+
+public class InvalidStatusTransitionException extends RuntimeException {
+    public InvalidStatusTransitionException(String message) {
+        super(message);
+    }
+}
